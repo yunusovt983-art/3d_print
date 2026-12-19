@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>3D-печать — 3D-атлас Harness 3D</title>
+  <meta name="description" content="STL, слои, траектория, смета и проверка AI в локальном прототипе 3D-печати Harness 3D.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="3D-печать — 3D-атлас Harness 3D">
+  <meta property="og:description" content="Печать, которая считается: от STL до слоёв, сметы и решения оператора.">
+  <meta property="og:url" content="https://yunusovt983-art.github.io/3d_print/">
+  <meta property="og:image" content="https://yunusovt983-art.github.io/3d_print/print/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="3D-печать, которая считается — атлас Harness 3D.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="3D-печать — 3D-атлас Harness 3D">
+  <meta name="twitter:description" content="Печать, которая считается: от STL до слоёв, сметы и решения оператора.">
+  <meta name="twitter:image" content="https://yunusovt983-art.github.io/3d_print/print/og.jpg">
+  <link rel="canonical" href="https://yunusovt983-art.github.io/3d_print/">
+  <meta name="theme-color" content="#08110d">
+  <link rel="icon" href="print/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Onest:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="print/print.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Harness 3D · 3D-печать — наверх">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <path d="M16 4.5 27 10.7 16 16.9 5 10.7 16 4.5Z" fill="currentColor" fill-opacity=".2" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="m5 15.2 11 6.2 11-6.2M5 20.6l11 6.2 11-6.2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand__name">HARNESS 3D</span>
+      <span class="brand__badge">3D-ПЕЧАТЬ</span>
+    </a>
+    <nav class="topnav" aria-label="Разделы 3D-печати">
+      <a href="#pipeline">Контур</a>
+      <a href="#prototype">Прототип</a>
+      <a href="#machine">Машина</a>
+      <a href="#limits">Границы</a>
+    </nav>
+    <a class="topbar__repo" href="https://github.com/yunusovt983-art/3d_print" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>3D-атлас · Harness 3D</p>
+          <h1 id="hero-title"><span>Печать,</span> <span>которая</span> <em>считается.</em></h1>
+          <p class="lead">STL, профиль принтера, слои, траектория, экономика и решение оператора. Прототип Harness 3D работает в браузере — локально и без подключения к станку.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="Harness3D.html">Открыть прототип
+              <svg viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M3.5 9h11M10 4.5 14.5 9 10 13.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#pipeline">Разобрать контур <span aria-hidden="true">↓</span></a>
+          </div>
+          <dl class="hero__stats">
+            <div><dt>слоёв в демо</dt><dd>180</dd></div>
+            <div><dt>масса по траектории</dt><dd>4,64 кг</dd></div>
+            <div><dt>движение XY</dt><dd>9,53 ч</dd></div>
+            <div><dt>предел STL</dt><dd>16 МБ</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__visual">
+          <figure class="hero-frame">
+            <div class="hero-frame__bar">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>harness3d.html · локальный прототип</span>
+              <span class="hero-frame__live">local</span>
+            </div>
+            <div class="hero-frame__screen">
+              <img src="print/prototype.webp" width="1100" height="768" alt="Прототип Harness 3D: основание столика, ползунок слоя 180/180 и экономика одной продажи." fetchpriority="high">
+            </div>
+            <figcaption>Основание столика · 180 / 180 слоёв · экономика одной продажи</figcaption>
+          </figure>
+          <div class="hero-badge hero-badge--one"><span>Слой</span><b>180 / 180</b></div>
+          <div class="hero-badge hero-badge--two"><span>H3D1</span><b>план · смета · SHA-256</b></div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#pipeline">Смотреть контур <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="section pipeline" id="pipeline" aria-labelledby="pipeline-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="chapter"><span>01</span> Производственный контур</p>
+            <h2 id="pipeline-title">STL → слои → путь → цена.</h2>
+          </div>
+          <p class="section-lead">Пять шагов, каждый оставляет проверяемый результат. Цена меняет смету, но не траекторию. Профиль меняет план — и только потом всё остальное.</p>
+        </div>
+
+        <ol class="pipeline-grid" aria-label="Путь от STL до решения">
+          <li data-reveal>
+            <span class="step__num">01</span><span class="step__code">print_profile</span>
+            <h3>Проверить профиль</h3>
+            <p>Bed, nozzle, filament, layer, speed, infill, max_flow. До нарезки — не после.</p>
+          </li>
+          <li data-reveal>
+            <span class="step__num">02</span><span class="step__code">slicer → toolpath::Job</span>
+            <h3>Нарезать и спланировать</h3>
+            <p>Контуры, заполнение, слои, движения, время XY и длина нити.</p>
+          </li>
+          <li data-reveal>
+            <span class="step__num">03</span><span class="step__code">gcode::fragment</span>
+            <h3>Найти сегмент</h3>
+            <p>Абсолютные XYZ и относительная подача. Фрагмент для анализа, не программа для станка.</p>
+          </li>
+          <li data-reveal>
+            <span class="step__num">04</span><span class="step__code">print_cost</span>
+            <h3>Посчитать сделку</h3>
+            <p>Масса, машинное время, брак, комплектующие, доставка, комиссия и остаток.</p>
+          </li>
+          <li data-reveal>
+            <span class="step__num">05</span><span class="step__code">ai_review</span>
+            <h3>Проверить совет</h3>
+            <p>JSON с версией, причиной и скоростью. Rust проверяет — оператор выбирает.</p>
+          </li>
+        </ol>
+
+        <div class="formula-band" data-reveal>
+          <div><span>объём</span><code>V = L<sub>xy</sub> × d<sub>nozzle</sub> × h<sub>layer</sub></code></div>
+          <div><span>масса</span><code>m = V × ρ / 1 000 000</code></div>
+          <div><span>безубыточная цена</span><code>cost / (1 − commission)</code></div>
+        </div>
+        <p class="source-note">Печатный контур в коде: <code>print_profile</code> · <code>slicer</code> · <code>toolpath</code> · <code>gcode</code> · <code>print_cost</code> · <code>ai_review</code> · <code>harness_web</code> — семь крейтов, 1 074 строки Rust. Плюс <code>harness3d</code> как координатор.</p>
+      </div>
+    </section>
+
+    <section class="section prototype" id="prototype" aria-labelledby="prototype-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="chapter"><span>02</span> Прототип</p>
+            <h2 id="prototype-title">Один экран. Три взгляда.</h2>
+          </div>
+          <p class="section-lead">Экономика, принтер и AI — три вкладки одной задачи. Переключайте, чтобы увидеть, что меняется до запуска печати.</p>
+        </div>
+
+        <div class="proto-tabs" data-tabs data-reveal>
+          <div class="proto-tabs__head">
+            <div class="proto-tabs__controls" role="tablist" aria-label="Вкладки прототипа">
+              <button class="proto-tab" id="proto-tab-economy" type="button" role="tab" aria-selected="true" aria-controls="proto-panel-economy" tabindex="0">Экономика</button>
+              <button class="proto-tab" id="proto-tab-printer" type="button" role="tab" aria-selected="false" aria-controls="proto-panel-printer" tabindex="-1">Принтер</button>
+              <button class="proto-tab" id="proto-tab-ai" type="button" role="tab" aria-selected="false" aria-controls="proto-panel-ai" tabindex="-1">AI</button>
+            </div>
+            <p class="proto-tabs__meta">Демо-столик · 330 × 330 × 360 мм · 180 слоёв · 193 304 перемещения</p>
+          </div>
+          <div class="proto-tabs__panels">
+            <figure class="proto-panel" id="proto-panel-economy" role="tabpanel" aria-labelledby="proto-tab-economy" tabindex="0">
+              <img src="print/tab-economy.webp" width="1100" height="782" alt="Вкладка «Экономика»: параметры одной продажи, комиссия, безубыточная цена и остаток." loading="lazy">
+              <figcaption>Экономика: цена, комиссия, брак, безубыточная цена и остаток.</figcaption>
+            </figure>
+            <figure class="proto-panel" id="proto-panel-printer" role="tabpanel" aria-labelledby="proto-tab-printer" tabindex="0" hidden>
+              <img src="print/tab-printer.webp" width="1100" height="782" alt="Вкладка «Принтер»: профиль FDM, размеры стола, сопло, слой, скорость и лимит потока." loading="lazy">
+              <figcaption>Принтер: профиль FDM — от размеров стола до предела потока.</figcaption>
+            </figure>
+            <figure class="proto-panel" id="proto-panel-ai" role="tabpanel" aria-labelledby="proto-tab-ai" tabindex="0" hidden>
+              <img src="print/tab-ai.webp" width="1100" height="782" alt="Вкладка AI: JSON-предложение, автор решения, проверка и выбор между A и B." loading="lazy">
+              <figcaption>AI: предложение в JSON, проверка Rust и явный выбор оператора.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="cap-row" data-reveal>
+          <article class="cap"><span>01</span><h3>Слои и срез</h3><p>Ползунок 1–180, 2D-сечение, вращение и масштаб.</p></article>
+          <article class="cap"><span>02</span><h3>G1 → сегмент</h3><p>Номер строки показывает слой, путь и сегмент.</p></article>
+          <article class="cap"><span>03</span><h3>Комплект .h3d</h3><p>STL, манифест, план, смета и SHA-256 в одном файле.</p></article>
+          <article class="cap"><span>04</span><h3>AI — не команда</h3><p>Предложение проверяется; профиль меняет выбор оператора.</p></article>
+        </div>
+
+        <div class="samples" data-reveal>
+          <p class="micro">Демо-файлы для кнопки «Открыть STL»</p>
+          <div class="samples__links">
+            <a href="samples/table.stl" download>table.stl <span>столик · 163 КБ ↓</span></a>
+            <a href="samples/gear.stl" download>gear.stl <span>шестерня · 31 КБ ↓</span></a>
+            <a href="samples/table.json" download>table.json <span>профиль столика ↓</span></a>
+            <a href="samples/profile.json" download>profile.json <span>профиль шестерни ↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section machine" id="machine" aria-labelledby="machine-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="chapter"><span>03</span> Машина и изделие</p>
+            <h2 id="machine-title">Меняется принтер, а не изделие.</h2>
+          </div>
+          <p class="section-lead">Модель, ревизия, история решений и условия продажи остаются с изделием. Новый профиль задаёт только исполнение.</p>
+        </div>
+
+        <div class="machine-grid">
+          <article class="machine-card machine-card--keep" data-reveal>
+            <p class="micro">Остаётся с изделием</p>
+            <h3>Модель и решение</h3>
+            <div class="tag-cloud"><span>STL</span><span>состав</span><span>ревизия</span><span>история решений</span><span>условия продажи</span></div>
+            <p>Новая машина открывает тот же проект, а не начинает новый.</p>
+          </article>
+          <div class="machine-arrow" aria-hidden="true">→</div>
+          <article class="machine-card machine-card--calc" data-reveal>
+            <p class="micro">Пересчитывается под машину</p>
+            <h3>Исполнение</h3>
+            <ul>
+              <li>профиль и адаптер</li>
+              <li>план и траектория</li>
+              <li>время, масса и смета</li>
+              <li>новый <code>plan_key</code></li>
+            </ul>
+            <p><code>revision</code> остаётся тем же. Право печатать даёт новый проверенный план.</p>
+          </article>
+        </div>
+        <p class="machine-note" data-reveal><span class="chip">Без привязки к вендору</span> Проверка A/B идёт на офлайн-симуляторах: одобрения и замеры старой машины не переезжают автоматически, а физический перенос — отдельный опыт.</p>
+      </div>
+    </section>
+
+    <section class="section limits" id="limits" aria-labelledby="limits-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="chapter"><span>04</span> Границы прототипа</p>
+            <h2 id="limits-title">Прототип не печатает. Он помогает решить.</h2>
+          </div>
+          <p class="section-lead">Здесь всё считается локально. Драйвера, прошивки и реального управления станком нет — и это написано на самом прототипе.</p>
+        </div>
+
+        <div class="limits-grid">
+          <article class="limit-card limit-card--yes" data-reveal>
+            <p class="micro">Есть в прототипе</p>
+            <ul>
+              <li>STL → слои → путь → фрагмент G-code</li>
+              <li>Профиль FDM и пересчёт слоёв</li>
+              <li>Масса, время XY, смета и остаток</li>
+              <li>Проверка AI-предложения и выбор A / B</li>
+              <li>Комплект <code>.h3d</code> и поиск сегмента G1</li>
+            </ul>
+          </article>
+          <article class="limit-card limit-card--no" data-reveal>
+            <p class="micro">Нет и не заявлено</p>
+            <ul>
+              <li>Подключения к принтеру и прошивке</li>
+              <li>Управления температурой, поддержек и ретракта</li>
+              <li>Проверки прочности и устойчивости изделия</li>
+              <li>Реальной модели AI — только проверяемый вход</li>
+              <li>Автосбора замеров, продаж и истории печати</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="limit-warning" role="note" data-reveal>
+          <strong>Не управляющая программа.</strong> Фрагмент G-code неполный и предназначен только для анализа. Демо включает печатное основание; столешница и крепёж — в комплектующих. Значения условные.
+        </div>
+
+        <div class="cta-row" data-reveal>
+          <div><p class="micro">Проверить на демо-столике</p><h3>Открыть локальный прототип</h3></div>
+          <a class="btn btn--primary" href="Harness3D.html">Открыть Harness3D.html <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div>
+        <p class="site-footer__brand">HARNESS 3D <span>/ 3D-ПЕЧАТЬ</span></p>
+        <p>Публичная витрина. Исходный код движка не публикуется.</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="https://yunusovt983-art.github.io/3d_cosmos/">Атлас «Космос»</a>
+        <a href="https://yunusovt983-art.github.io/3d_harness/">Общий атлас Harness 3D</a>
+        <a href="https://github.com/yunusovt983-art/3d_print" target="_blank" rel="noopener">Репозиторий сайта <span aria-hidden="true">↗</span></a>
+        <a href="#top">Наверх <span aria-hidden="true">↑</span></a>
+      </div>
+      <p class="colophon">Срез 19.12.2026 · сцены работают в браузере · прототип автономен, сеть ему не нужна</p>
+    </div>
+  </footer>
+
+  <script src="print/print.js" defer></script>
+</body>
+</html>
